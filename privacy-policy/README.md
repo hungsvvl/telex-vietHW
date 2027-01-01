@@ -95,7 +95,7 @@ Simplified Chinese: https://hungsvvl.github.io/telex-vietHW/g-viewer/guide/zh-cn
 - Platform: HarmonyOS NEXT
 - Supported devices: Mobile phone, Tablet
 - Developer and data controller: `NGUYEN THANH HUNG`
-- Contact: hng89tn@gmail.com or https://github.com/hungsvvl/telex-vietHW/issues
+- Contact: support@gnavi.vn or https://github.com/hungsvvl/telex-vietHW/issues
 - Last updated: July 30, 2026
 
 ## Real Permission Usage
@@ -139,7 +139,7 @@ VietKey 不保存逐键日志，不会将文本或音频上传到服务器，也
 
 For privacy, support, or deletion requests, please contact:
 
-mailto:hng89tn@gmail.com
+mailto:support@gnavi.vn
 https://github.com/hungsvvl/telex-vietHW/issues
 
 ## G Navigation for iOS
@@ -147,11 +147,11 @@ https://github.com/hungsvvl/telex-vietHW/issues
 Privacy Policy URLs:
 
 ```text
-Vietnamese (default): https://hungsvvl.github.io/telex-vietHW/privacy-policy/g-navigation-ios/
-English: https://hungsvvl.github.io/telex-vietHW/privacy-policy/g-navigation-ios/en/
+Vietnamese (default): https://gnavi.vn/privacy/ios/
+English: https://gnavi.vn/privacy/ios/en/
 ```
 
-The iOS app is its own page because it is its own app: it reads no notifications,
-records no audio, has no account, no trial and no Premium, and talks to a
-different set of services than the Android build. The URL above is the one in
-App Store Connect and in the app's own Settings tab.
+The iOS app has its own page because its data handling differs from the Android
+build. Signing in with Apple or Google is optional for the map and most features
+and is needed for contributions and for Premium. The app's own privacy link opens
+the page above; the earlier `g-navigation-ios/` addresses lead to it.
